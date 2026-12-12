@@ -110,35 +110,6 @@ These are median CPU timings across nine runs per version on one PC. The benchma
 <tr>
 <td width="50%" valign="top">
 
-#### Circle of Doom
-
-<img src="assets/circle-practice.png" width="100%" alt="Browser playtest showing the shrinking arena and dash cooldown.">
-
-A **JavaScript and Canvas** survival game with a shrinking arena, upgrade drafts and bosses. Guided practice lets players learn the controls before taking on a full run.
-
-</td>
-<td width="50%" valign="top">
-
-#### Steal a Dinosaur
-
-<img src="assets/dinosaur.webp" width="100%" alt="Concept art of a baby triceratops running through a forest.">
-
-*Concept art.* Seven Roblox biomes, each with its own guardian. I’m tuning the transition from chase to search so players can tell when a creature has lost sight of them.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-#### Character rigs & armour
-
-I use **Python and Roblox Studio** to test how layered armour follows an animated body while keeping the original face controls.
-
-Splitting a hood and two crests accounted for all **1,255 triangles**. The next test was watching the collar and sleeves as the character moved. A perfect count can still hide a bad seam.
-
-</td>
-<td valign="top">
-
 #### SharePoint Alert Publisher
 
 <img src="assets/alert-flow.svg" width="100%" alt="Power Apps to Power Automate to Teams to SharePoint.">
@@ -146,9 +117,7 @@ Splitting a hood and two crests accounted for all **1,255 triangles**. The next 
 My Power Apps prototype sends an announcement to Teams Activity through Power Automate. Selecting it opens the SharePoint page inside Teams. I tested the full flow with synthetic data.
 
 </td>
-</tr>
-<tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 #### LinkForge
 
@@ -157,27 +126,20 @@ My Power Apps prototype sends an announcement to Teams Activity through Power Au
 An ExtendScript tool that takes linked InDesign images through Photoshop, then relinks them and restores the framing. A photo used in ten frames only needs processing once.
 
 </td>
-<td valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 #### NovaWall
 
 A Windows firewall utility with a NovaGui interface. I use **Windows Filtering Platform** rules to show which programs are trying to connect and control access per application.
 
 </td>
-</tr>
-<tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 #### SharePoint web parts
 
 An SPFx component loads a template from a document library and resizes to its content. Editors can update the page without rebuilding the component.
-
-</td>
-<td valign="top">
-
-#### Review Map NZ
-
-A Leaflet map with video reviews, community ratings and moderation backed by Supabase. I’ve also worked on a map with a very specific brief, finding New Zealand’s best mince and cheese pies.
 
 </td>
 </tr>
@@ -187,7 +149,36 @@ A Leaflet map with video reviews, community ratings and moderation backed by Sup
 
 ### 🧰 Tech I use
 
-<img src="assets/toolbox.svg" width="100%" alt="C++, C#, TypeScript, JavaScript, PowerShell, Python, Luau and HLSL. DirectX, OpenGL, Vulkan, OpenXR, game engines, analysis tools, web development, Microsoft 365 and creative software.">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/tech-stack-mobile.svg">
+  <img src="assets/tech-stack.svg" width="100%" alt="Reverse engineering, binary analysis, game engines, Windows, graphics, programming, developer tools, web, Microsoft 365 and creative software. Full text list below.">
+</picture>
+
+</div>
+
+<details>
+<summary><b>Tech stack in plain text</b></summary>
+
+- **Reverse engineering** — IDA Pro, Ghidra, x64dbg, Cheat Engine, ReClass.NET, Process Hacker
+- **Binary analysis** — x86, x64, Assembly, PE files, PDB symbols, Disassembly, Decompilation
+- **Network diagnostics** — Wireshark, Fiddler, HTTP Debugger
+- **Game engines** — Unreal Engine 4 & 5, Unity, Frostbite, 4A Engine, CryEngine, Decima, Saber Swarm, Volition CTG, RAGE
+- **Native development** — C++17, C#, Win32, MSVC, Windows SDK, Windows Filtering Platform
+- **Graphics & VR** — DirectX 9 / 11 / 12, DXGI, OpenGL, Vulkan, OpenXR, HLSL, DirectComposition, NovaGui
+- **Input & devices** — XInput, DirectInput, HID, Keyboard & mouse, Gamepads, VR controllers
+- **Scripting** — Python, PowerShell, Lua, Luau, Batch, ExtendScript
+- **Developer tools** — Visual Studio, VS Code, Git, GitHub CLI, npm, Playwright
+- **Tool integration** — MCP SDK, TypeScript, Node.js, Zod, JSON, Command-line tools
+- **Web interfaces** — HTML, CSS, JavaScript, React, Vite, SVG, Canvas, Leaflet
+- **Data & hosting** — SQL, Supabase, PostgreSQL, Netlify, Cloudflare D1, Drizzle ORM
+- **Microsoft 365** — SharePoint, SPFx, Teams, Power Apps, Power Fx, Power Automate, Microsoft Graph, Entra ID
+- **3D & creative** — Blender, Roblox Studio, Photoshop, InDesign, After Effects
+- **Video & capture** — VEGAS Pro, OBS Studio, NVIDIA NVENC
+- **Exploring** — DirectX 12 internals, Model geometry, id Tech, Dunia, Source
+
+</details>
+
+<div align="center">
 
 ### 🚀 Right now
 
