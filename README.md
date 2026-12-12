@@ -1,6 +1,6 @@
 <a id="top"></a>
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Travers · Developer in Australia · Graphics, games and automation">
+  <img src="assets/travers-wireframe.svg" width="100%" alt="Travers · Developer in Australia · Graphics, games and automation">
 </p>
 
 <p align="center">
