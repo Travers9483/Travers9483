@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 346" width="960" height="346" role="img" aria-labelledby="title" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="title">NovaGui benchmark · median CPU time per frame</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.5"><stop stop-color="#09131f"/><stop offset="1" stop-color="#101832"/></linearGradient>
+<linearGradient id="ink" x2="1" y2=".5"><stop stop-color="#65f9d7"/><stop offset=".5" stop-color="#63d4ff"/><stop offset="1" stop-color="#b596ff"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#31567a" stop-opacity=".52"/><stop offset="1" stop-color="#081329" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#98cbea" opacity=".18"/></pattern>
+</defs>
+<style>
+.spin{transform-origin:866px 184px;animation:orbit 75s linear infinite}
+.trace{stroke-dasharray:9 24;animation:route 2.5s linear infinite}
+.breathe{animation:glint 4s ease-in-out infinite alternate}
+@keyframes glint{to{opacity:.38}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes route{to{stroke-dashoffset:-66}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="960" height="346" rx="24" fill="url(#bg)" />
+<text x="36" y="53" font-size="32" font-weight="700" fill="#f4f7ff" >CPU time per frame</text><text x="928" y="51" font-size="22" font-weight="500" fill="#a4b6cc" text-anchor="end">µs  /  lower is better</text><text x="36" y="128" font-size="25" font-weight="600" fill="#f4f7ff" >Triangles</text><rect x="216" y="85" width="530.019" height="21" rx="5" fill="#a69bea" /><text x="762.019" y="104" font-size="23" font-weight="650" fill="#a69bea" >841.3</text><rect x="216" y="119" width="388.521" height="21" rx="5" fill="#64efce" /><text x="620.521" y="138" font-size="23" font-weight="650" fill="#64efce" >616.7</text><text x="927" y="128" font-size="25" font-weight="650" fill="#64efce" text-anchor="end">−26.7%</text><text x="36" y="230" font-size="25" font-weight="600" fill="#f4f7ff" >SDF shapes</text><rect x="216" y="187" width="363.25800000000004" height="21" rx="5" fill="#a69bea" /><text x="595.258" y="206" font-size="23" font-weight="650" fill="#a69bea" >576.6</text><rect x="216" y="221" width="280.539" height="21" rx="5" fill="#64efce" /><text x="512.539" y="240" font-size="23" font-weight="650" fill="#64efce" >445.3</text><text x="927" y="230" font-size="25" font-weight="650" fill="#64efce" text-anchor="end">−22.8%</text><path d="M36 273h888" fill="none" stroke="#344862" stroke-width="1" /><circle cx="47" cy="309" r="8" fill="#a69bea" /><text x="66" y="316" font-size="22" font-weight="500" fill="#f4f7ff" >Rev 18</text><circle cx="194" cy="309" r="8" fill="#64efce" /><text x="213" y="316" font-size="22" font-weight="500" fill="#f4f7ff" >Rev 19</text><text x="927" y="316" font-size="22" font-weight="500" fill="#a4b6cc" text-anchor="end">Median of 9 runs per revision</text>
+</svg>
