@@ -58,10 +58,10 @@
       <text class="name" x="600" y="172" fill="url(#ink)">Hi, I’m Travers</text>
     </g>
     <g class="sans" text-anchor="middle">
-      <text class="tag t1" x="600" y="230">Graphics and game tech in C++</text>
-      <text class="tag t2" x="600" y="230">Reverse engineering and analysis</text>
-      <text class="tag t3" x="600" y="230">Microsoft 365 solutions</text>
-      <text class="tag t4" x="600" y="230">Tools that automate the boring bits</text>
+      <text class="tag t1" x="600" y="230">C++ graphics and game tools</text>
+      <text class="tag t2" x="600" y="230">Reverse engineering and Windows internals</text>
+      <text class="tag t3" x="600" y="230">SharePoint and Teams automation</text>
+      <text class="tag t4" x="600" y="230">Roblox, Blender and VR</text>
     </g>
     <path class="w2" fill="url(#sea)" fill-opacity=".16" d="M0 294 Q75 282 150 294 T300 294 T450 294 T600 294 T750 294 T900 294 T1050 294 T1200 294 T1350 294 T1500 294 T1650 294 T1800 294 T1950 294 T2100 294 T2250 294 T2400 294 V320 H0Z"/>
     <path class="w1" fill="url(#sea)" fill-opacity=".28" d="M0 300 Q60 286 120 300 T240 300 T360 300 T480 300 T600 300 T720 300 T840 300 T960 300 T1080 300 T1200 300 T1320 300 T1440 300 T1560 300 T1680 300 T1800 300 T1920 300 T2040 300 T2160 300 T2280 300 T2400 300 V320 H0Z"/>
