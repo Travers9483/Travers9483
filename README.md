@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/aurora.webp" width="100%" alt="Hi, I’m Travers. Reverse engineering and game tech.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/aurora.webp"><img src="assets/aurora-motion.svg" width="100%" alt="Hi, I’m Travers. Reverse engineering and game tech."></picture>
 
 <br>
 
@@ -9,24 +9,28 @@ I’m an Australian developer focused on **reverse engineering games and Windows
 Most of my research is private. Here’s how it translates into engine documentation, modding tools, compatibility fixes and real-time graphics.
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still/overview-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/overview.svg">
   <source media="(max-width: 600px)" srcset="assets/overview-mobile.svg">
   <img src="assets/overview.svg" width="100%" alt="Eight engine guides, 16 research playbook chapters, six games sharing one core, 50+ NovaGui projects and five rendering backends.">
 </picture>
 
-### 🔬 Reverse engineering & game systems
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/icon-research.svg"><img src="assets/icon-research.svg" width="26" height="26" align="absmiddle" alt=""></picture> Reverse engineering & game systems
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still/disciplines-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/disciplines.svg">
   <source media="(max-width: 600px)" srcset="assets/disciplines-mobile.svg">
   <img src="assets/disciplines.svg" width="100%" alt="Binary analysis, engine research, runtime debugging, 3D data, Windows compatibility, research tooling, graphics and validation.">
 </picture>
 
-### 🌟 Featured research & tools
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/icon-featured.svg"><img src="assets/icon-featured.svg" width="26" height="26" align="absmiddle" alt=""></picture> Featured research & tools
 
 </div>
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/shared-core.svg" width="100%" alt="Six games spanning x86 and x64, DirectX 9 and 11, connected to one shared C++ framework."></td>
+<td width="50%" align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/shared-core.svg"><img src="assets/shared-core.svg" width="100%" alt="Six games spanning x86 and x64, DirectX 9 and 11, connected to one shared C++ framework."></picture></td>
 <td width="50%" valign="middle">
 
 #### One engine family, six games
@@ -40,7 +44,7 @@ I compared six titles built on **Volition’s CTG engine**, from 32-bit DirectX 
 </td>
 </tr>
 <tr>
-<td align="center"><img src="assets/mcp.svg" width="100%" alt="Diagram of my MCP server connecting a client to desktop analysis tools."></td>
+<td align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/mcp.svg"><img src="assets/mcp.svg" width="100%" alt="Diagram of my MCP server connecting a client to desktop analysis tools."></picture></td>
 <td valign="middle">
 
 #### A workbench for reverse engineering
@@ -52,7 +56,7 @@ My TypeScript MCP server brings those tools into one workflow. With hundreds of 
 </td>
 </tr>
 <tr>
-<td align="center"><img src="assets/novagui.png" width="100%" alt="NovaGui Slate design study with a live preview and frame budget."></td>
+<td align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/novagui.png"><img src="assets/novagui-motion.svg" width="100%" alt="NovaGui Slate design study with a live preview and frame budget."></picture></td>
 <td valign="middle">
 
 #### NovaGui · Making research visible
@@ -66,7 +70,7 @@ A recent redraw fix cut CPU time by **26.7%** in my dense triangle benchmark.
 </td>
 </tr>
 <tr>
-<td align="center"><img src="assets/openxr.webp" width="100%" alt="Concept illustration of a VR headset with separate views for the left and right eye."></td>
+<td align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/openxr.webp"><img src="assets/openxr-motion.svg" width="100%" alt="Concept illustration of a VR headset with separate views for the left and right eye."></picture></td>
 <td valign="middle">
 
 #### Inside the OpenXR frame
@@ -81,7 +85,7 @@ I use **OpenXR composition layers** for each job, matching the pose and field of
 </tr>
 </table>
 
-### 🔎 Field notes
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/icon-notes.svg"><img src="assets/icon-notes.svg" width="26" height="26" align="absmiddle" alt=""></picture> Field notes
 
 **Engine research.** I keep separate guides for Unreal Engine 4 and 5, Frostbite, 4A, CryEngine, Decima, Saber Swarm, Volition CTG and Rockstar RAGE. I use them to compare how engines organise objects, animate characters and turn world coordinates into what you see on screen.
 
@@ -94,7 +98,7 @@ I use **OpenXR composition layers** for each job, matching the pose and field of
 
 Two frames can use the same vertices but draw different shapes if the triangles connect those vertices differently. I added the index data to NovaGui’s frame comparison and processed four blocks at once on supported CPUs.
 
-<img src="assets/frame-times.svg" width="100%" alt="CPU time per frame fell from 841.3 to 616.7 microseconds for triangles and 576.6 to 445.3 microseconds for SDF shapes.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/frame-times.svg"><img src="assets/frame-times.svg" width="100%" alt="CPU time per frame fell from 841.3 to 616.7 microseconds for triangles and 576.6 to 445.3 microseconds for SDF shapes."></picture>
 
 These are median CPU timings across nine runs per version on one PC. The benchmark excludes GPU presentation. [Full measurements and regression checks](notes/frame-comparison.md)
 
@@ -102,7 +106,7 @@ These are median CPU timings across nine runs per version on one PC. The benchma
 
 <div align="center">
 
-### 🧩 Beyond reverse engineering
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/icon-projects.svg"><img src="assets/icon-projects.svg" width="26" height="26" align="absmiddle" alt=""></picture> Beyond reverse engineering
 
 </div>
 
@@ -112,7 +116,7 @@ These are median CPU timings across nine runs per version on one PC. The benchma
 
 #### SharePoint Alert Publisher
 
-<img src="assets/alert-flow.svg" width="100%" alt="Power Apps to Power Automate to Teams to SharePoint.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/alert-flow.svg"><img src="assets/alert-flow.svg" width="100%" alt="Power Apps to Power Automate to Teams to SharePoint."></picture>
 
 My Power Apps prototype sends an announcement to Teams Activity through Power Automate. Selecting it opens the SharePoint page inside Teams. I tested the full flow with synthetic data.
 
@@ -121,7 +125,7 @@ My Power Apps prototype sends an announcement to Teams Activity through Power Au
 
 #### LinkForge
 
-<img src="assets/linkforge.svg" width="100%" alt="One Photoshop export serves three InDesign placements.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/linkforge.svg"><img src="assets/linkforge.svg" width="100%" alt="One Photoshop export serves three InDesign placements."></picture>
 
 An ExtendScript tool that takes linked InDesign images through Photoshop, then relinks them and restores the framing. A photo used in ten frames only needs processing once.
 
@@ -147,9 +151,11 @@ An SPFx component loads a template from a document library and resizes to its co
 
 <div align="center">
 
-### 🧰 Tech I use
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/icon-tech.svg"><img src="assets/icon-tech.svg" width="26" height="26" align="absmiddle" alt=""></picture> Tech I use
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still/tech-stack-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/tech-stack.svg">
   <source media="(max-width: 600px)" srcset="assets/tech-stack-mobile.svg">
   <img src="assets/tech-stack.svg" width="100%" alt="Reverse engineering, binary analysis, game engines, Windows, graphics, programming, developer tools, web, Microsoft 365 and creative software. Full text list below.">
 </picture>
@@ -180,9 +186,9 @@ An SPFx component loads a template from a document library and resizes to its co
 
 <div align="center">
 
-### 🚀 Right now
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/icon-now.svg"><img src="assets/icon-now.svg" width="26" height="26" align="absmiddle" alt=""></picture> Right now
 
-<img src="assets/in-progress.svg" width="100%" alt="Engine comparisons, runtime validation, MCP workflows, frame profiling and VR rendering.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/in-progress.svg"><img src="assets/in-progress.svg" width="100%" alt="Engine comparisons, runtime validation, MCP workflows, frame profiling and VR rendering."></picture>
 
 </div>
 
@@ -190,14 +196,14 @@ An SPFx component loads a template from a document library and resizes to its co
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 How I work
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/icon-method.svg"><img src="assets/icon-method.svg" width="26" height="26" align="absmiddle" alt=""></picture> How I work
 
 I prototype quickly, then check the result in the running application. I keep notes on what I observed, how to reproduce it and what still needs testing. When a finding looks reusable, I try it on a second independent example.
 
 </td>
 <td width="50%" valign="top">
 
-### 🤝 Open to
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/icon-open.svg"><img src="assets/icon-open.svg" width="26" height="26" align="absmiddle" alt=""></picture> Open to
 
 **Reverse engineering, C++ developer tools, software compatibility and real-time graphics.**
 
@@ -208,5 +214,5 @@ I’m also interested in VR, game systems, Microsoft 365 and workflow automation
 </table>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by.">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/footer.svg"><img src="assets/footer.svg" width="100%" alt="Thanks for stopping by."></picture>
 </p>

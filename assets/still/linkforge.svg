@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 288" width="960" height="288" role="img" aria-labelledby="title" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="title">One source image processed once for three different InDesign frames</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.5"><stop stop-color="#09131f"/><stop offset="1" stop-color="#101832"/></linearGradient>
+<linearGradient id="ink" x2="1" y2=".5"><stop stop-color="#65f9d7"/><stop offset=".5" stop-color="#63d4ff"/><stop offset="1" stop-color="#b596ff"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#31567a" stop-opacity=".52"/><stop offset="1" stop-color="#081329" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#98cbea" opacity=".18"/></pattern>
+</defs>
+<style>*{animation:none!important;transition:none!important}
+.spin{transform-origin:866px 184px;animation:orbit 75s linear infinite}
+.trace{stroke-dasharray:9 24;animation:route 2.5s linear infinite}
+.breathe{animation:glint 4s ease-in-out infinite alternate}
+@keyframes glint{to{opacity:.38}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes route{to{stroke-dashoffset:-66}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+svg svg circle{animation:day 6s ease-in-out infinite}@keyframes day{50%{transform:translate(-14px,-11px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="960" height="288" rx="24" fill="url(#bg)" />
+<rect x="0" y="0" width="960" height="288" rx="24" fill="url(#grid)" /><text x="36" y="53" font-size="30" font-weight="700" fill="#f4f7ff" >LinkForge</text><text x="924" y="53" font-size="23" font-weight="500" fill="#a4b6cc" text-anchor="end">One source photo · Three placements</text><svg x="36" y="102" width="192" height="118" viewBox="0 0 180 110" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="180" height="110" rx="0" fill="#263d64" /><circle cx="117" cy="38" r="19" fill="#ffd8ac" /><path d="M0 90L66 16 113 71 154 36 180 74V110H0Z" fill="#b0a8fa"/><path d="M0 91L66 16 39 80 0 110ZM154 36L129 83 97 93Z" fill="#797bc9"/><path d="M0 57Q55 104 180 70V110H0Z" fill="#286b7d"/><path d="M0 92Q56 100 180 58V110H0Z" fill="#55d4b9"/></svg><path d="M245 161h97M532 161h97" fill="none" stroke="#547f9d" stroke-width="3" /><path d="M245 161h97M532 161h97" fill="none" stroke="#64efce" stroke-width="3" class="trace"/><rect x="350" y="107" width="174" height="108" rx="15" fill="#152744" stroke="#aa9cf8" stroke-width="2"/><text x="437" y="153" font-size="24" font-weight="650" fill="#b7a5ff" text-anchor="middle">Photoshop</text><text x="437" y="185" font-size="21" font-weight="500" fill="#f4f7ff" text-anchor="middle">1 export</text><rect x="644" y="82" width="280" height="154" rx="6" fill="#ecf2ff" /><svg x="656" y="94" width="130" height="130" viewBox="0 0 180 110" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="180" height="110" rx="0" fill="#263d64" /><circle cx="117" cy="38" r="19" fill="#ffd8ac" /><path d="M0 90L66 16 113 71 154 36 180 74V110H0Z" fill="#b0a8fa"/><path d="M0 91L66 16 39 80 0 110ZM154 36L129 83 97 93Z" fill="#797bc9"/><path d="M0 57Q55 104 180 70V110H0Z" fill="#286b7d"/><path d="M0 92Q56 100 180 58V110H0Z" fill="#55d4b9"/></svg><svg x="798" y="94" width="114" height="56" viewBox="0 0 180 110" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="180" height="110" rx="0" fill="#263d64" /><circle cx="117" cy="38" r="19" fill="#ffd8ac" /><path d="M0 90L66 16 113 71 154 36 180 74V110H0Z" fill="#b0a8fa"/><path d="M0 91L66 16 39 80 0 110ZM154 36L129 83 97 93Z" fill="#797bc9"/><path d="M0 57Q55 104 180 70V110H0Z" fill="#286b7d"/><path d="M0 92Q56 100 180 58V110H0Z" fill="#55d4b9"/></svg><svg x="798" y="162" width="114" height="62" viewBox="0 0 180 110" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="180" height="110" rx="0" fill="#263d64" /><circle cx="117" cy="38" r="19" fill="#ffd8ac" /><path d="M0 90L66 16 113 71 154 36 180 74V110H0Z" fill="#b0a8fa"/><path d="M0 91L66 16 39 80 0 110ZM154 36L129 83 97 93Z" fill="#797bc9"/><path d="M0 57Q55 104 180 70V110H0Z" fill="#286b7d"/><path d="M0 92Q56 100 180 58V110H0Z" fill="#55d4b9"/></svg>
+</svg>

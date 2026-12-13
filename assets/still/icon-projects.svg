@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="-2 -2 36 36" fill="none" stroke="#b598ff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<style>*{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:no-preference){
+.light{animation:trace 4s linear infinite;stroke-dasharray:12 88}
+.detail{transform-box:fill-box;transform-origin:center;animation:beat 3s ease-in-out infinite}
+@keyframes trace{to{stroke-dashoffset:-100}}
+@keyframes beat{50%{transform:scale(.78);opacity:.62}}
+}</style>
+<rect x="-1.5" y="-1.5" width="35" height="35" rx="10" fill="#101a30" stroke="none"/>
+<path d="M4 4H13V13H4ZM4 19H13V28H4ZM19 19H28V28H19Z"/><path class="light" d="M4 4H13V13H4ZM4 19H13V28H4ZM19 19H28V28H19Z" pathLength="100" stroke="#fff" stroke-width="2.7" opacity=".68"/>
+<g class="detail" stroke="#fff"><path d="M23 3L29 9 23 15 17 9Z"/></g>
+</svg>

@@ -8,8 +8,8 @@
 <rect width="560" height="420" rx="18" fill="#0c1428"/><rect width="560" height="420" rx="18" fill="url(#dots)"/>
 <text x="280" y="43" font-weight="700" font-size="21" letter-spacing="3" fill="#8be2ff">VOLITION · CTG</text>
 <g stroke="url(#b)" stroke-width="3" fill="none">
-<path id="links" d="M280 157V188M55 228V188H505V228M145 228V188M235 228V188M325 228V188M415 228V188M55 278V325M145 278V325M235 278V325M325 278V325M415 278V325M505 278V325" opacity=".34"/>
-<use href="#links" class="flow" style="opacity:1"/>
+<path opacity=".32" d="M280 157V188M55 228V188H505V228M145 228V188M235 228V188M325 228V188M415 228V188M55 278V325M145 278V325M235 278V325M325 278V325M415 278V325M505 278V325"/><path class="flow" id="links" d="M280 157V188M55 228V188H505V228M145 228V188M235 228V188M325 228V188M415 228V188M55 278V325M145 278V325M235 278V325M325 278V325M415 278V325M505 278V325" opacity=".95"/>
+
 </g>
 <rect x="42" y="65" width="476" height="92" rx="14" fill="url(#a)" stroke="url(#b)" stroke-width="2"/>
 <text x="280" y="104" font-size="29" font-weight="700">Shared C++ core</text><text x="280" y="134" font-size="19" fill="#bae3fc">Menus · Profiles · Input · Diagnostics</text>
